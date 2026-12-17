@@ -2,11 +2,11 @@
 import os
 import sys
 
-# Three beats: the vacation (owner away till the 21st), the cat's own
-# deadline (dinner), the job ad (her role is open; thumbs = can opener).
+# Board-approved line: the owner (Maya) is away; the cat's "urgent matters"
+# protocol is a fixed time (5), food, and a strict no-touching policy.
 LINE = (
-    "Out of office: My human is in Lisbon until the 21st. "
-    "If she's not back by dinner, her position is open. Must have thumbs."
+    "Out of office: Maya is on vacation. For urgent matters, "
+    "stop by at 5, feed me, and do not touch me."
 )
 
 
